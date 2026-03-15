@@ -2,20 +2,14 @@
 //  ContentView.swift
 //  Dime
 //
-//  Created by Andrew Sun on 3/12/26.
+//  Root entry — delegates to MainTabView.
 //
 
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        MainTabView()
     }
 }
 

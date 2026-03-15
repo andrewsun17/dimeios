@@ -9,9 +9,14 @@ import SwiftUI
 
 @main
 struct DimeApp: App {
+    init() {
+        ImagePipeline.configureSharedCacheIfNeeded()
+    }
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
+                .environment(\.font, .dime(.body))
         }
     }
 }

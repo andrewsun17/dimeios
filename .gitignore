@@ -1,0 +1,26 @@
+# ── Secrets — NEVER commit these ──────────────────────────────────────────────
+Config.xcconfig
+Secrets.plist
+
+# ── Xcode ──────────────────────────────────────────────────────────────────────
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# ── CocoaPods ──────────────────────────────────────────────────────────────────
+Pods/
+*.xcworkspace
+
+# ── Swift Package Manager ──────────────────────────────────────────────────────
+.build/
+.swiftpm/
+.pydeps/
+
+# ── macOS ──────────────────────────────────────────────────────────────────────
+.DS_Store

@@ -6,14 +6,25 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		605573142F635DC000599640 /* Dime.txt in Resources */ = {isa = PBXBuildFile; fileRef = 605573132F635DBF00599640 /* Dime.txt */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		605572A22F634BDC00599640 /* Dime.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Dime.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		605572B02F634BDD00599640 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		605573132F635DBF00599640 /* Dime.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Dime.txt; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		605572A42F634BDC00599640 /* Dime */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Dime;
+			sourceTree = "<group>";
+		};
+		6055731A2F63649200599640 /* Mock */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Mock;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,8 +43,11 @@
 		605572992F634BDC00599640 = {
 			isa = PBXGroup;
 			children = (
+				6055731A2F63649200599640 /* Mock */,
+				605572B02F634BDD00599640 /* Config.xcconfig */,
 				605572A42F634BDC00599640 /* Dime */,
 				605572A32F634BDC00599640 /* Products */,
+				605573132F635DBF00599640 /* Dime.txt */,
 			);
 			sourceTree = "<group>";
 		};
@@ -62,6 +76,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				605572A42F634BDC00599640 /* Dime */,
+				6055731A2F63649200599640 /* Mock */,
 			);
 			name = Dime;
 			packageProductDependencies = (
@@ -109,6 +124,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				605573142F635DC000599640 /* Dime.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -241,15 +257,25 @@
 		};
 		605572AE2F634BDD00599640 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 605572B02F634BDD00599640 /* Config.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YF2S5Z6A23;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = dime;
+				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_CFBundleIcons_CFBundlePrimaryIcon_CFBundleIconFiles_0 = AppIcon;
+				INFOPLIST_KEY_CFBundleIcons_CFBundlePrimaryIcon_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_CFBundleIcons_iPad_CFBundlePrimaryIcon_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Dime uses calendar access to add your planned date itinerary as an event.";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Dime uses calendar access to add your planned date itinerary as an event.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Dime uses your location to suggest nearby date spots and bias search results to your area.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -270,28 +296,39 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = 1;
 				XROS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Debug;
 		};
 		605572AF2F634BDD00599640 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 605572B02F634BDD00599640 /* Config.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YF2S5Z6A23;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = dime;
+				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_CFBundleIcons_CFBundlePrimaryIcon_CFBundleIconFiles_0 = AppIcon;
+				INFOPLIST_KEY_CFBundleIcons_CFBundlePrimaryIcon_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_CFBundleIcons_iPad_CFBundlePrimaryIcon_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription = "Dime uses calendar access to add your planned date itinerary as an event.";
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Dime uses calendar access to add your planned date itinerary as an event.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Dime uses your location to suggest nearby date spots and bias search results to your area.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -312,13 +349,14 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = 1;
 				XROS_DEPLOYMENT_TARGET = 26.2;
 			};
 			name = Release;
